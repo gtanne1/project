@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen" class="screen">
+        <div class="glass-card">
+            <h2>Welcome Back</h2>
+            <p>Please sign in to view your notes.</p>
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <button onclick="showApp()">Sign In</button>
+        </div>
+    </div>
+
+    <div id="app-screen" class="screen hidden">
+        <nav class="navbar">
+            <h1>My Notes</h1>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+        </nav>
+
+        <main class="app-content">
+               <h1>Add a New Note</h1>
+                <h2>Say something?</h2>
+            <div class="note-input-area">
+                <input type="text" id="note-title" placeholder="Title...">
+                <br>
+                <textarea id="note-content" placeholder="Take a note..."></textarea>
+                <br>
+                <button id="add-btn" onclick="addNote()">Add Note</button>
+            </div>
+
+            <div id="notes-container">
+                </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

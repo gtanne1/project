@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Screen Toggle Logic */
+.hidden { display: none !important; }
+.screen { width: 100%; height: 100vh; display: flex; justify-content: center; align-items: center; }
+
+/* GLASSMORPHISM SIGN-IN */
+.glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    color: white;
+}
+
+.glass-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    outline: none;
+}
+
+.glass-card input::placeholder { color: #ddd; }
+
+.glass-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: none;
+    background: #fff;
+    color: #764ba2;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* WHITE INDEX APP */
+#app-screen {
+    background: #fc01f8;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.navbar {
+    width: 100%;
+    background: rgb(0, 200, 255);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.app-content {
+    width: 100%;
+    max-width: 800px;
+    padding: 40px 20px;
+}
+
+.note-input-area {
+    background: #00d0ff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    border: 2px solid #ffffff;
+}
+
+.note-input-area input, .note-input-area textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    background-color: #00ffff;
+}
+
+#add-btn {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Notes Grid */
+#notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.note-card {
+    background: rgb(215, 238, 86);
+    backdrop-filter: blur(5px);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.delete-btn {
+    color: #ff4d4d;
+    cursor: pointer;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    display: block;
+}
+.logout-btn {
+    background: #d907fe;
+    color: rgb(254, 254, 254);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.glass-card button:hover {
+    background: #f0f0f0;
+}
+.note-card:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.note-card .delete-btn:hover {
+    text-decoration: underline;
+}
+.logout-btn:hover {
+    background: #ff0000;
+}
+h1,h2 {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: 20px;
+    
+}
